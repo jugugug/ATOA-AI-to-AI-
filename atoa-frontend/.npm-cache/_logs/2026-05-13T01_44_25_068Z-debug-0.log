@@ -1,0 +1,107 @@
+0 verbose cli D:\professionalsoftware\nodejs\node.exe D:\professionalsoftware\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.2
+2 info using node@v22.16.0
+3 silly config load:file:D:\professionalsoftware\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\myproject\atoa\atoa-frontend\.npmrc
+5 silly config load:file:C:\Users\30974\.npmrc
+6 silly config load:file:D:\professionalsoftware\nodejs\node_global\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install"
+9 verbose logfile logs-max:10 dir:D:\myproject\atoa\atoa-frontend\.npm-cache\_logs\2026-05-13T01_44_25_068Z-
+10 verbose logfile D:\myproject\atoa\atoa-frontend\.npm-cache\_logs\2026-05-13T01_44_25_068Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest vue@^3.5.13
+15 silly packumentCache full:https://registry.npmjs.org/vue cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/npm 2745ms
+17 http fetch GET 200 https://registry.npmjs.org/vue 3725ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/vue set size:undefined disposed:false
+19 silly fetch manifest typescript@~5.7.0
+20 silly packumentCache full:https://registry.npmjs.org/typescript cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/typescript 8291ms (cache miss)
+22 silly packumentCache full:https://registry.npmjs.org/typescript set size:undefined disposed:false
+23 silly fetch manifest vue-router@^4.5.0
+24 silly packumentCache full:https://registry.npmjs.org/vue-router cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/vue-router 2013ms (cache miss)
+26 silly packumentCache full:https://registry.npmjs.org/vue-router set size:undefined disposed:false
+27 silly fetch manifest pinia@^2.3.0
+28 silly packumentCache full:https://registry.npmjs.org/pinia cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/pinia 1145ms (cache miss)
+30 silly packumentCache full:https://registry.npmjs.org/pinia set size:undefined disposed:false
+31 silly fetch manifest axios@^1.7.9
+32 silly packumentCache full:https://registry.npmjs.org/axios cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/axios 1305ms (cache miss)
+34 silly packumentCache full:https://registry.npmjs.org/axios set size:undefined disposed:false
+35 silly fetch manifest pinia-plugin-persistedstate@^4.1.3
+36 silly packumentCache full:https://registry.npmjs.org/pinia-plugin-persistedstate cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/pinia-plugin-persistedstate 708ms (cache miss)
+38 silly packumentCache full:https://registry.npmjs.org/pinia-plugin-persistedstate set size:undefined disposed:false
+39 silly fetch manifest @nuxt/kit@>=3.0.0
+40 silly packumentCache full:https://registry.npmjs.org/@nuxt%2fkit cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/@nuxt%2fkit 968ms (cache miss)
+42 silly packumentCache full:https://registry.npmjs.org/@nuxt%2fkit set size:undefined disposed:false
+43 silly fetch manifest @pinia/nuxt@>=0.10.0
+44 silly packumentCache full:https://registry.npmjs.org/@pinia%2fnuxt cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/@pinia%2fnuxt 1021ms (cache miss)
+46 silly packumentCache full:https://registry.npmjs.org/@pinia%2fnuxt set size:undefined disposed:false
+47 silly fetch manifest pinia@^3.0.4
+48 silly packumentCache full:https://registry.npmjs.org/pinia cache-miss
+49 http cache https://registry.npmjs.org/pinia 6ms (cache hit)
+50 silly packumentCache full:https://registry.npmjs.org/pinia set size:548450 disposed:false
+51 silly fetch manifest pinia@>=3.0.0
+52 silly packumentCache full:https://registry.npmjs.org/pinia cache-hit
+53 silly fetch manifest typescript@>=4.5.0
+54 silly packumentCache full:https://registry.npmjs.org/typescript cache-miss
+55 http cache https://registry.npmjs.org/typescript 23ms (cache hit)
+56 silly packumentCache full:https://registry.npmjs.org/typescript set size:15409943 disposed:false
+57 silly fetch manifest vue@^3.5.11
+58 silly packumentCache full:https://registry.npmjs.org/vue cache-miss
+59 http cache https://registry.npmjs.org/vue 7ms (cache hit)
+60 silly packumentCache full:https://registry.npmjs.org/vue set size:2032433 disposed:false
+61 verbose stack Error: unable to resolve dependency tree
+61 verbose stack     at #failPeerConflict (D:\professionalsoftware\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1363:25)
+61 verbose stack     at #loadPeerSet (D:\professionalsoftware\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1356:29)
+61 verbose stack     at async #buildDepStep (D:\professionalsoftware\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:904:11)
+61 verbose stack     at async Arborist.buildIdealTree (D:\professionalsoftware\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:181:7)
+61 verbose stack     at async Promise.all (index 1)
+61 verbose stack     at async Arborist.reify (D:\professionalsoftware\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:131:5)
+61 verbose stack     at async Install.exec (D:\professionalsoftware\nodejs\node_modules\npm\lib\commands\install.js:150:5)
+61 verbose stack     at async Npm.exec (D:\professionalsoftware\nodejs\node_modules\npm\lib\npm.js:207:9)
+61 verbose stack     at async module.exports (D:\professionalsoftware\nodejs\node_modules\npm\lib\cli\entry.js:74:5)
+62 error code ERESOLVE
+63 error ERESOLVE unable to resolve dependency tree
+64 error
+65 error While resolving: atoa-frontend@0.0.1
+65 error Found: pinia@2.3.1
+65 error node_modules/pinia
+65 error   pinia@"^2.3.0" from the root project
+65 error
+65 error Could not resolve dependency:
+65 error peerOptional pinia@">=3.0.0" from pinia-plugin-persistedstate@4.7.1
+65 error node_modules/pinia-plugin-persistedstate
+65 error   pinia-plugin-persistedstate@"^4.1.3" from the root project
+65 error
+65 error Fix the upstream dependency conflict, or retry
+65 error this command with --force or --legacy-peer-deps
+65 error to accept an incorrect (and potentially broken) dependency resolution.
+66 error
+66 error
+66 error For a full report see:
+66 error D:\myproject\atoa\atoa-frontend\.npm-cache\_logs\2026-05-13T01_44_25_068Z-eresolve-report.txt
+67 silly unfinished npm timer reify 1778636665563
+68 silly unfinished npm timer reify:loadTrees 1778636665563
+69 silly unfinished npm timer idealTree:buildDeps 1778636665573
+70 silly unfinished npm timer idealTree:#root 1778636665573
+71 verbose cwd D:\myproject\atoa\atoa-frontend
+72 verbose os Windows_NT 10.0.26200
+73 verbose node v22.16.0
+74 verbose npm  v10.9.2
+75 notice
+75 notice New major version of npm available! 10.9.2 -> 11.14.1
+75 notice Changelog: https://github.com/npm/cli/releases/tag/v11.14.1
+75 notice To update run: npm install -g npm@11.14.1
+75 notice  { force: true, [Symbol(proc-log.meta)]: true }
+76 verbose exit 1
+77 verbose code 1
+78 error A complete log of this run can be found in: D:\myproject\atoa\atoa-frontend\.npm-cache\_logs\2026-05-13T01_44_25_068Z-debug-0.log

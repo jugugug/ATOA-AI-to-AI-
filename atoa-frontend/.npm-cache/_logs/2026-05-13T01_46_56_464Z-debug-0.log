@@ -1,0 +1,18 @@
+0 verbose cli D:\professionalsoftware\nodejs\node.exe D:\professionalsoftware\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.2
+2 info using node@v22.16.0
+3 silly config load:file:D:\professionalsoftware\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\myproject\atoa\atoa-frontend\.npmrc
+5 silly config load:file:C:\Users\30974\.npmrc
+6 silly config load:file:D:\professionalsoftware\nodejs\node_global\etc\npmrc
+7 verbose title npm exec vue-tsc --noEmit
+8 verbose argv "exec" "--" "vue-tsc" "--noEmit"
+9 verbose logfile logs-max:10 dir:D:\myproject\atoa\atoa-frontend\.npm-cache\_logs\2026-05-13T01_46_56_464Z-
+10 verbose logfile D:\myproject\atoa\atoa-frontend\.npm-cache\_logs\2026-05-13T01_46_56_464Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose cwd D:\myproject\atoa\atoa-frontend
+13 verbose os Windows_NT 10.0.26200
+14 verbose node v22.16.0
+15 verbose npm  v10.9.2
+16 verbose exit 0
+17 info ok

@@ -1,0 +1,1 @@
+import{d as t,c as s,a as o,o as a,_ as n}from"./index-Cva126UJ.js";const _={class:"edit-job"},d=t({__name:"EditJobView",setup(r){return(c,e)=>(a(),s("div",_,[...e[0]||(e[0]=[o("h2",null,"编辑职位",-1),o("p",null,"编辑职位 - 复用 CreateJobView 表单逻辑",-1)])]))}}),p=n(d,[["__scopeId","data-v-2d956b0f"]]);export{p as default};
